@@ -1,0 +1,17 @@
+:root {
+  --bg-page-gradient: radial-gradient(circle at 20% 20%, #c8b296 0%, #8f7455 55%, #6d553b 100%);
+  --bg-card: #d9c9b4;
+  --bg-input: #e5d8c7;
+  --border-input: rgba(110, 74, 38, 0.22);
+  --text-primary: #4a2e14;
+  --text-muted: #9e8870;
+  --text-placeholder: #cbbba7;
+  --accent-brown: #58310e;
+  --accent-brown-hover: #422308;
+  --error-color: #a61b1b;
+
+  --radius-card: 18px;
+  --radius-input: 8px;
+  --radius-btn: 14px;
+  --error-slot-height: 20px; /* مساحة محجوزة ثابتة لمنع الانزياح */
+}
